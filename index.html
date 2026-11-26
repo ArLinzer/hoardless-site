@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hoardless: the Mac disk cleaner for developers and AI builders</title>
+  <meta name="description" content="Hoardless finds the build output, node_modules, AI models, simulators and caches your dev tools leave behind, and cleans them up safely, with undo.">
+  <meta property="og:title" content="Hoardless: the Mac disk cleaner for developers and AI builders">
+  <meta property="og:description" content="Find what your dev and AI tools left behind. Clean it up safely, with undo.">
+  <meta property="og:image" content="icon.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="icon.png" alt="">Hoardless</a>
+    <div class="links">
+      <a href="#finds">What it finds</a>
+      <a href="#safety">Safety</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn primary small" href="#get" data-show="prelaunch">Join the waitlist</a>
+      <a class="btn primary small" data-download data-show="launched">Download</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="get">
+  <div class="wrap">
+    <img class="icon" src="icon.png" alt="Hoardless app icon">
+    <div><span class="eyebrow">For developers and AI builders on macOS</span></div>
+    <h1>Your Mac is full of old experiments.</h1>
+    <p class="lede">Hoardless finds the <code>node_modules</code>, virtual environments, build output, AI models, simulators and caches your tools leave behind, and cleans them up safely, with undo.</p>
+
+    <div data-show="prelaunch">
+      <form class="waitlist" data-waitlist method="post">
+        <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address">
+        <button class="btn primary" type="submit">Join the waitlist</button>
+      </form>
+      <p class="fineprint" data-waitlist-note>One email when it launches. Nothing else.</p>
+    </div>
+
+    <div data-show="launched">
+      <div class="cta">
+        <a class="btn primary" data-download>Download free trial</a>
+        <a class="btn secondary" data-buy>Buy Pro · <span data-price>$24</span></a>
+      </div>
+      <p class="fineprint">macOS 14 or later · Apple Silicon and Intel · Notarized by Apple<span data-version></span></p>
+    </div>
+
+    <div class="mock" role="img" aria-label="Hoardless showing cleanup items grouped by category, each with a size and a safety tier">
+      <div class="titlebar">
+        <span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span>
+        <strong>Cleanup</strong>
+      </div>
+      <div class="body">
+        <div class="side">
+          <div>Overview</div><div>Projects</div><div>Organize</div><div>Space</div><div class="on">Cleanup</div><div>History</div><div>Settings</div>
+        </div>
+        <div class="main">
+          <div class="group"><span>Project build junk</span><span>3 · 5.6 GB</span></div>
+          <div class="row"><span class="box on"></span><span>node_modules<small>~/Projects/weather-bot</small></span><span class="size">1.2 GB</span><span class="tier safe">Safe</span></div>
+          <div class="row"><span class="box on"></span><span>Rust target<small>~/Projects/tiny-db</small></span><span class="size">3.8 GB</span><span class="tier safe">Safe</span></div>
+          <div class="row"><span class="box"></span><span>Python virtual environment (.venv)<small style="color:var(--review)">⚠ Built 2 days ago; project looks active.</small></span><span class="size">640 MB</span><span class="tier review">Review</span></div>
+          <div class="group"><span>AI models</span><span>2 · 21.9 GB</span></div>
+          <div class="row"><span class="box"></span><span>qwen2.5-coder:32b<small>Pulled 4 months ago</small></span><span class="size">19.9 GB</span><span class="tier review">Review</span></div>
+          <div class="row"><span class="box"></span><span>llama3.2:3b<small>Pulled 6 months ago</small></span><span class="size">2.0 GB</span><span class="tier review">Review</span></div>
+          <div class="group"><span>Xcode and simulators</span><span>2 · 14.5 GB</span></div>
+          <div class="row"><span class="box on"></span><span>Xcode DerivedData<small>~/Library/Developer/Xcode</small></span><span class="size">6.1 GB</span><span class="tier safe">Safe</span></div>
+          <div class="row"><span class="box"></span><span>iOS 18.2 simulator runtime<small>Last used 5 months ago</small></span><span class="size">8.4 GB</span><span class="tier review">Review</span></div>
+          <div class="group"><span>AI tool data</span><span>1 · 84 MB</span></div>
+          <div class="row"><span class="box"></span><span>Claude Code history<small>~/Projects/old-agent (deleted) · 12 sessions</small></span><span class="size">84 MB</span><span class="tier personal">Personal</span></div>
+          <div class="bar"><span>3 selected · 11.1 GB</span><span class="btn primary">Review plan…</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="finds">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>It knows where dev tools hide space</h2>
+      <p>General cleaners see "Library" and "Caches". Hoardless knows what a <code>target</code> folder is, which project it belongs to, and whether you touched it this week.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="emoji">📦</div><h3>Project build junk</h3><p>node_modules, Python virtual environments, Rust target, SwiftPM and Xcode builds, Gradle, CocoaPods, Next.js, CMake and ESP-IDF output, and tool caches.</p></div>
+      <div class="card"><div class="emoji">🧠</div><h3>AI models</h3><p>Ollama models you pulled once and forgot, with when each was last pulled.</p></div>
+      <div class="card"><div class="emoji">📱</div><h3>Xcode and simulators</h3><p>DerivedData, simulator runtimes and caches, unavailable simulators, DeviceSupport, archives and SwiftUI preview caches.</p></div>
+      <div class="card"><div class="emoji">🍺</div><h3>Package caches</h3><p>Homebrew, npm, pnpm, uv, Playwright browsers, and more, cleaned with each tool's own command where it has one.</p></div>
+      <div class="card"><div class="emoji">💬</div><h3>AI tool leftovers</h3><p>Claude Code history for projects you've deleted, and the sessions that belong to each project you still have.</p></div>
+      <div class="card"><div class="emoji">🗂️</div><h3>Everything else</h3><p>Data left by apps you deleted, iCloud downloads you can free locally, and large or old files you pick yourself.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="safety" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Built to never surprise you</h2>
+      <p>A cleaner you're afraid to use is useless. Every item gets a safety tier, so you always know what removing it costs.</p>
+    </div>
+    <div class="tiers">
+      <div class="card" style="--c:var(--safe)"><h3>Safe</h3><p>Caches and build output that rebuild themselves. The only tier Hoardless ever selects for you.</p></div>
+      <div class="card" style="--c:var(--review)"><h3>Review</h3><p>Dependencies, models and simulators. Fine to remove, but getting them back takes time or a download.</p></div>
+      <div class="card" style="--c:var(--personal)"><h3>Personal</h3><p>Your own files and app data. Never selected for you; you check each one.</p></div>
+    </div>
+    <ul class="checks">
+      <li>Every cleanup shows a plan first. Nothing is removed until you confirm.</li>
+      <li>Files go to the Trash and can be put back from History.</li>
+      <li>Never removes files tracked in git, and checks each item again right before it acts.</li>
+      <li>Build output in a project you touched recently is marked Review, not Safe.</li>
+      <li>Uses each tool's own cleanup command where one exists, and tells you when that can't be undone.</li>
+      <li>Never deletes on a schedule. Weekly scans only look, then notify you.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap split">
+    <div>
+      <h2>See every project at once</h2>
+      <p>Hoardless finds the projects scattered across your Desktop, Documents and Downloads, and shows what each one costs.</p>
+      <ul>
+        <li>Size, last activity, git status and unsaved work for each project</li>
+        <li>Stale projects and duplicate copies, side by side</li>
+        <li>The Claude Code, Codex and Kimi sessions that belong to each one</li>
+        <li><strong>Archive</strong> a project to a zip on any drive, and restore it later <span class="pro-tag">PRO</span></li>
+        <li><strong>Organize</strong> projects into folders. Claude Code history moves along, and MCP configs, shell profiles and git worktrees are updated <span class="pro-tag">PRO</span></li>
+      </ul>
+    </div>
+    <div class="projects" role="img" aria-label="A list of projects with their size and status">
+      <div class="head"><span>Project</span><span class="num">Size</span><span style="justify-self:end">Status</span></div>
+      <div class="item"><span>rag-demo<small>~/Projects/ai-agents · 3 Claude sessions</small></span><span class="num">1.9 GB</span><span class="pill">Active</span></div>
+      <div class="item"><span>weather-bot<small>~/Desktop · last change 7 months ago</small></span><span class="num">1.4 GB</span><span class="pill stale">Stale</span></div>
+      <div class="item"><span>tiny-db copy<small>~/Downloads · same as ~/Projects/tiny-db</small></span><span class="num">3.9 GB</span><span class="pill stale">Duplicate</span></div>
+      <div class="item"><span>esp-sensor<small>~/Projects/esp32 · 4 uncommitted changes</small></span><span class="num">820 MB</span><span class="pill">Unsaved work</span></div>
+      <div class="item"><span>ios-habits<small>~/Documents · last change 1 year ago</small></span><span class="num">2.6 GB</span><span class="pill stale">Stale</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt band" id="privacy">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Stays on your Mac</h2>
+      <p>Scans run locally. Hoardless never uploads your files, file names or scan results. It only goes online to check your license and look for app updates. <a href="privacy.html">Privacy policy</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Free to clean. Pro to take control.</h2>
+      <p>Every copy starts with a 14-day trial of Pro. After that, the free version keeps scanning and cleaning safe items.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <div class="price">$0</div>
+        <div class="note">Forever</div>
+        <ul>
+          <li>Scan your whole Mac</li>
+          <li>Overview, Projects and the space map</li>
+          <li>Clean Safe items: caches and build output</li>
+          <li>History and undo</li>
+          <li>Command-line tool</li>
+        </ul>
+        <a class="btn secondary" href="#get" data-show="prelaunch">Join the waitlist</a>
+        <a class="btn secondary" data-download data-show="launched">Download</a>
+      </div>
+      <div class="plan featured">
+        <h3>Pro</h3>
+        <div class="price"><span data-price>$24</span> <small>one-time</small></div>
+        <div class="note">Try everything free for 14 days</div>
+        <ul>
+          <li>Everything in Free</li>
+          <li>Clean models, dependencies, simulators and large files</li>
+          <li>Archive and restore projects</li>
+          <li>Organize projects, with Claude Code history and MCP configs kept working</li>
+          <li>Weekly scans with notifications</li>
+        </ul>
+        <a class="btn primary" href="#get" data-show="prelaunch">Join the waitlist</a>
+        <a class="btn primary" data-buy data-show="launched">Buy Pro</a>
+      </div>
+    </div>
+    <p class="fineprint" style="text-align:center;margin-top:22px">Sold by Lemon Squeezy, which handles payment, tax and refunds. <a href="terms.html">License Agreement</a></p>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="section-head"><h2>Questions</h2></div>
+    <div class="faq">
+      <details><summary>Is it safe to let an app delete things?</summary>
+        <p>Hoardless never deletes on its own. It shows a plan, you confirm it, and files go to the Trash so you can put them back from History. It won't touch files tracked in git, and it checks each item again right before acting. Only Safe items, which rebuild themselves, are ever selected for you.</p></details>
+      <details><summary>Why does it ask for Full Disk Access?</summary>
+        <p>macOS hides the Trash and some app folders from every app until you allow it. Without access Hoardless still works, but its totals are incomplete. The access is used only to measure and clean what you choose.</p></details>
+      <details><summary>Why isn't it on the Mac App Store?</summary>
+        <p>App Store apps can't see your whole disk or run tools like <code>brew</code>, <code>ollama</code> and <code>xcrun</code>, which is exactly what Hoardless needs to clean properly. It's signed and notarized by Apple instead.</p></details>
+      <details><summary>What happens when the trial ends?</summary>
+        <p>Nothing breaks. Hoardless keeps scanning and cleaning Safe items for free. Pro features ask for a license when you use them.</p></details>
+      <details><summary>Can I move my license to a new Mac?</summary>
+        <p>Yes. Choose Deactivate on this Mac in Settings, then activate the key on the new one.</p></details>
+      <details><summary>Which Macs does it run on?</summary>
+        <p>macOS 14 Sonoma or later, on Apple Silicon and Intel.</p></details>
+      <details><summary>Is there a command-line tool?</summary>
+        <p>Yes, read-only: <code>hoardless scan</code>, <code>projects</code>, <code>organize</code> and <code>large</code>. Add <code>--json</code> to <code>scan</code> for scripts and coding agents.</p></details>
+      <details data-support hidden><summary>How do I get help?</summary>
+        <p>Email <a data-support-link></a>. A person answers.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Hoardless</span>
+    <div class="links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">License Agreement</a>
+      <a data-support-link hidden></a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

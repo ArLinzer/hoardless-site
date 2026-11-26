@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Hoardless</title>
+  <meta name="description" content="What Hoardless does and doesn't collect.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="icon.png" alt="">Hoardless</a>
+    <div class="links"><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a></div>
+  </div>
+</nav>
+
+<main class="prose">
+  <h1>Privacy</h1>
+  <p class="updated">Last updated 26 November 2026</p>
+
+  <p><strong>The short version:</strong> Hoardless scans your Mac on your Mac. Your files, file names, folders and scan results never leave it. The app goes online for only two things: checking your license and checking for updates.</p>
+
+  <h2>What stays on your Mac</h2>
+  <p>Everything Hoardless finds and does is stored only on your Mac:</p>
+  <ul>
+    <li>Settings, the History of what was cleaned, scan history, archives and moves, in <code>~/Library/Application Support/Hoardless</code>.</li>
+    <li>Temporary data in <code>~/Library/Caches/Hoardless</code>.</li>
+  </ul>
+  <p>Uninstall Hoardless from its Settings to move all of it to the Trash.</p>
+
+  <h2>License checks</h2>
+  <p>When you activate a Pro license, and at most once a week after that, Hoardless contacts the license service of Lemon Squeezy, which sells Hoardless Pro. It sends:</p>
+  <ul>
+    <li>your license key;</li>
+    <li>your Mac's hardware model (for example "Mac15,6"), so you can tell your activations apart. Not your Mac's name.</li>
+  </ul>
+  <p>The answer includes the name and email address on the order, which Hoardless shows in its Settings and keeps only on your Mac. During the 14-day trial, nothing is sent.</p>
+
+  <h2>Update checks</h2>
+  <p>About once a day, Hoardless downloads a small list of available versions from our website. Like any web request, this reveals your IP address and the app's version to the web host. No information about your Mac or your files is sent. You can turn automatic checks off in Settings.</p>
+
+  <h2>Feedback and crash reports</h2>
+  <p>Nothing is reported automatically. If Hoardless quit unexpectedly, it asks on the next launch whether you want to send the crash report. If you choose Send Feedback or send a crash report, it opens as an email in your own mail app, so you can read and edit everything before sending. It includes the app version, macOS version and your Mac's hardware model. A crash report also contains technical details from macOS, which can include folder paths, but none of your files.</p>
+
+  <h2>Buying Pro</h2>
+  <p>Purchases are handled by Lemon Squeezy as the merchant of record. They process your payment and send your license. Their <a href="https://www.lemonsqueezy.com/privacy" rel="noopener">privacy policy</a> covers what you give them at checkout. We receive your name, email address and order details so we can provide your license and support.</p>
+
+  <h2>This website</h2>
+  <p>This site uses no cookies, analytics or trackers. If you join the waitlist, your email address is kept by our email provider and used only to tell you about Hoardless. You can unsubscribe from any email.</p>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>Upload your files, file names, folder structure or scan results.</li>
+    <li>Use analytics, advertising or tracking in the app.</li>
+    <li>Send crash reports or diagnostics without asking you.</li>
+    <li>Sell or share your information, apart from the license and payment processing described above.</li>
+  </ul>
+
+  <h2>Questions or requests</h2>
+  <p>To ask what we hold about you, or to have it deleted, email <a data-support-link>us</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span data-year>2026</span> Hoardless</span>
+    <div class="links"><a href="index.html">Home</a><a href="terms.html">License Agreement</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
