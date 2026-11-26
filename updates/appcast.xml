@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Hoardless</title>
+        <item>
+            <title>0.9.1</title>
+            <pubDate>Thu, 26 Nov 2026 17:53:10 +0800</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://hoardless.arlinz.com/updates/Hoardless-0.9.1.dmg" length="6932769" type="application/octet-stream" sparkle:edSignature="JfjGL4HTrc+QFoqdzWPz+KEyPXIzlLzNysIiRNQxCE/MZCYSG14SLKioFFmY7ReFMj3Hyn3KbIupzNa4h7DcCw=="/>
+        </item>
+    </channel>
+</rss>
